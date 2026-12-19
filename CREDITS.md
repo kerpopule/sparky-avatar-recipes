@@ -1,0 +1,10 @@
+# Attribution and distribution boundaries
+
+Sparky contributors wrote the UI, camera and voice catalog examples, and the listening motion adapter. No upstream code or assets are vendored. Dependencies are obtained separately.
+
+- [Enntity Labs / SparkLive](https://github.com/Enntity/sparklive/tree/2ce0d094666abb0e27bf66ff7a85fcbc242ad9be) — avatar runtime, motion bank architecture and inspiration for the framing. Copyright 2026 Enntity Labs; [Apache 2.0 source license](https://github.com/Enntity/sparklive/blob/2ce0d094666abb0e27bf66ff7a85fcbc242ad9be/LICENSE). The link identifies the licensing reference, not a guarantee of API compatibility. If distributing modified upstream files, retain their license, copyright, applicable notices and mark changes. Do not relabel them MIT.
+- SoulX-FlashHead and [Lightricks LTX-Video](https://github.com/Lightricks/LTX-Video) — upstream identifies LTX Video 0.9 encoder/decoder components of its FlashHead pack as **research only**. Check the exact pack license and obtain clearance for promotional or commercial use. The starter Mira avatar is separately credited to Enntity under CC BY 4.0; it is not included.
+- [OpenCV](https://opencv.org/license/) and [NumPy](https://numpy.org/doc/stable/license.html) — array processing and interpolation. Apple SwiftUI, UIKit, ImageIO and Vision are provided by the Apple SDK.
+- Optional reference stack, not included: [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) and its [separate model terms](https://huggingface.co/kyutai/pocket-tts), [Kokoro by hexgrad](https://huggingface.co/hexgrad/Kokoro-82M), [Resemble AI Enhance](https://github.com/resemble-ai/resemble-enhance), [OpenAI Whisper](https://github.com/openai/whisper), [Qwen](https://github.com/QwenLM), [DeepSeek](https://github.com/deepseek-ai) and [Nous Research Hermes Agent](https://github.com/NousResearch/hermes-agent). Consult each exact version, voice, model card and license. No endorsement implied.
+
+Do not contribute personal photos, cloned voices, credentials, model files, test recordings or private service addresses. Verify provenance, consent and output rights separately before sharing demos.
