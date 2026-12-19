@@ -1,4 +1,28 @@
+![Sparky Avatar Recipes — wide framing lab with Orbit](demo/wide1250.png)
+
 # Sparky Avatar Recipes
+
+**Build a portrait call that still looks right when the phone unfolds.** Start with a square frame. Keep the face in view, let the shoulders move slightly between turns, and give different portraits the same voice without copying recordings.
+
+[Try the framing lab](#framing-lab) · [Run the checks](#try-it) · [Integrate with SparkLive](#integration-order) · [Credits & licenses](CREDITS.md)
+
+## Framing lab
+
+Download the repository and open [`demo/index.html`](demo/index.html) in a modern browser. Toggle **Portrait → Wide** and resize the window. Watch the antenna: it stays in frame while the extra width fills with color from the portrait. No server, account, camera or model needed.
+
+| Portrait · browser screenshot | Listening · actual Python output |
+|:---:|:---:|
+| <img src="demo/portrait375.png" width="210" alt="Portrait mode in the offline lab"> | <img src="demo/listen.webp" width="320" alt="Orbit shifts slightly while listening"> |
+| [SwiftUI framing](PortraitStage.swift) | [ListeningPose](listening.py) · 25 fps input |
+
+Orbit is an original illustration. The browser lab demonstrates framing, not face detection or a live call. The animation runs the same still through `ListeningPose` for 120 frames. During speech the code returns the original frame unchanged.
+
+## Pick a recipe
+
+- [Capture one face](PortraitCamera.swift) — normalize orientation and reject empty or group shots with Apple Vision.
+- [Fit the screen](PortraitStage.swift) — keep a sharp foreground and soften only the surrounding space.
+- [Reuse a voice](VoiceCatalog.swift) — change outfits or portraits without enrolling again.
+- [Animate the pause](listening.py) — apply subtle idle motion before encoding, never over talking frames.
 
 Independent integration examples for portrait calls built around [SparkLive](https://github.com/Enntity/sparklive). This is a companion, not a fork, an official distribution, or a complete call service. These examples cover the phone and the boundary between decoded video and transport. No private app history, avatar assets, speech profiles, models or upstream source are included.
 
